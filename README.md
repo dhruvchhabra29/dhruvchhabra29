@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Dhruv+Chhabra;Full-Stack+Developer;Open+Source+Contributor;Problem+Solver+%26+Tech+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Dhruv+Chhabra;B.Tech+Computer+Science+%26+AI%2FML;Newton+School+of+Technology+X;Expected+Graduation+2029" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -18,13 +18,15 @@
 
 <img align="right" width="250" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcThpZ21uYnJ5MW9pbXlpYmlqZnFxaDVkNWl1aDBrbWk2NDF5MXVnZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pa0dwxL1PinsDeIaQB/giphy.gif" alt="Coding" style="margin-left: 20px; margin-bottom: 20px;"/>
 
-- 🔭 I'm currently working as **Software Engineer**
-- 🌱 I'm currently learning **System Design, Rust, and Cloud Architecture**
-- 👯 I'm looking to collaborate on **Open Source Projects & Innovative Web Apps**
-- 💬 Ask me about **React, Node.js, TypeScript, Python, DevOps**
+- 🎓 B.Tech Computer Science (AI & ML) — Newton School of Technology X, Rishihood University
+- 🎯 Expected graduation: 2029
+- 🔭 Currently building: AI/ML projects, embedded systems, and self-hosted infrastructure
+- 🌱 Learning: System Design, Rust, Cloud Architecture, Local LLM deployment
+- 👯 Looking to collaborate on: Open Source AI, Robotics, and Infrastructure projects
+- 💬 Ask me about: Python, FastAPI, Node.js, TypeScript, Docker, Linux, ESP32, LLM agents
 - 📫 How to reach me: **dhruvchhabra29@hotmail.com**
-- ⚡ Fun fact: **I debug with console.log and I'm not ashamed** 😄
-- 🎯 Goal for 2026: **Contribute to 50+ open source projects**
+- ⚡ Fun fact: I debug with console.log and I'm not ashamed 😄
+- 🎯 Goal for 2027: Build 5+ production-ready AI and embedded projects
 
 ---
 
@@ -47,11 +49,13 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
 </div>
 
-#### Backend
+#### Backend & AI/ML
 <div align="left">
   <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" />
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="FastAPI" />
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=go" height="40" alt="Go" />
   <img width="8" />
@@ -79,6 +83,23 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="Docker" />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" />
+</div>
+
+#### Embedded & Hardware
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=arduino" height="40" alt="Arduino" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/espidf/espidf-original.svg" height="40" alt="ESP-IDF" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/freertos/freertos-original.svg" height="40" alt="FreeRTOS" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kicad/kicad-original.svg" height="40" alt="KiCad" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" />
+  <img width="8" />
+  <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" />
 </div>
 
 #### DevOps & Tools
@@ -87,14 +108,23 @@
   <img width="8" />
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
   <img width="8" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" />
-  <img width="8" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/circleci/circleci-plain.svg" height="40" alt="CircleCI" />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="Terraform" />
 </div>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| [KALKI-OS](https://github.com/dhruvchhabra29/KALKI-OS) | Ubuntu Server-based OS blueprint with AI as systemd service | Ubuntu, systemd, Python, AI |
+| [SHIVA](https://github.com/dhruvchhabra29/SHIVA) | Multi-agent AI assistant for daily task management | Python, LLM, Agent orchestration |
+| [ESP-Brain](https://github.com/dhruvchhabra29/ESP-Brain) | Portable AI memory appliance with ESP32-S3 and USB storage | ESP32-S3, ESP-IDF, FAT32, REST/MCP |
+| [Chess-engine](https://github.com/dhruvchhabra29/Chess-engine) | Chess engine with local AI and weight manipulation | Rust, chess crate |
 
 ---
 
@@ -108,7 +138,6 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=dhruvchhabra29&locale=en&mode=daily&theme=github-dark-blue&hide_border=false&border_radius=10&order=3&fire=FF4500" height="200" alt="GitHub Streak" />
 </div>
-
 
 ---
 
